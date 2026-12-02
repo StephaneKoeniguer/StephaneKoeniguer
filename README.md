@@ -2,7 +2,7 @@
  
 Hi, I'm Stéphane!<br><br>
 I'm a web developer, where I spend my days debugging production issues, reading server logs and writing scripts.
-I like building tools that solve the real problems I run into, and I'm now looking for a **web developer position** around **Strasbourg** 🇫🇷.<br><br>
+I like building tools that solve the real problems I run into, and I'm now looking for a **web developer position** around **Strasbourg** .<br><br>
  
 # 🚀 Projects
  
